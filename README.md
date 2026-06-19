@@ -1,45 +1,138 @@
-# Shamsa Immigration Website
+Shamsa Immigration Website
 
-A professional immigration consulting website built for a real client in Canada.
+A production-ready immigration consulting website built for a Canadian immigration firm. The project focuses on trust, credibility, lead generation, SEO, accessibility, and a premium user experience for prospective immigrants and international students.
 
-## Overview
+Live Website
 
-Shamsa Immigration Website is a multilingual immigration consulting website designed to provide information about Canadian immigration pathways, study permits, work permits, business immigration, visitor visas, and legal immigration services.
+https://shamsa.ca
 
-The project was developed as a production-ready static website with a strong focus on user experience, responsive design, SEO, and maintainability.
+Overview
 
-## Tech Stack
+Shamsa Immigration is a professional website developed for a licensed Canadian immigration consultancy. The platform provides information about study permits, work permits, permanent residency pathways, visitor visas, business immigration, and legal immigration services.
 
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Design
-- SEO Optimization
+The website was designed and deployed as a real client project with a strong emphasis on performance, responsive design, SEO, and conversion-focused user journeys.
 
-## Features
+Features
 
-- Fully responsive design
-- Persian and English content
-- Service-specific landing pages
-- Contact and consultation forms
-- FAQ sections
-- SEO-friendly structure
-- Reusable HTML components
-- Sitemap and robots configuration
+* Fully responsive design
+* Multi-page architecture
+* Professional legal and immigration branding
+* Consultation booking workflow
+* Service-specific landing pages
+* SEO-optimized metadata
+* Structured data (Schema.org)
+* Open Graph and social sharing support
+* Accessibility-focused implementation
+* Mobile-first user experience
+* Contact and lead generation forms
+* Custom 404 page
+* XML sitemap
+* Robots.txt configuration
 
-## What I Learned
+Services Covered
 
-- Building and maintaining a real client project
-- Structuring large static websites
-- SEO implementation
-- Responsive web design
-- Component-based frontend organization
-- Client-focused development workflow
+* Study Permits
+* Work Permits
+* Visitor Visas
+* Express Entry
+* Provincial Nominee Programs (PNP)
+* Family Sponsorship
+* Permanent Residency
+* Business Immigration
+* Start-Up Visa
+* Judicial Review
+* Mandamus Applications
+* Refugee and Immigration Legal Services
 
-## Status
+Technologies Used
 
-Completed and deployed.
+* HTML5
+* CSS3
+* JavaScript
+* Formspree
+* JSON-LD Structured Data
+* SEO Best Practices
 
-## Disclaimer
+Project Structure
 
-This repository is shared for portfolio and educational purposes.
+/
+├── index.html
+├── pages/
+│   ├── about.html
+│   ├── contact.html
+│   ├── book-consultation.html
+│   ├── study/
+│   ├── work/
+│   ├── visitor/
+│   ├── immigration/
+│   ├── legal/
+│   └── business/
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── components/
+├── sitemap.xml
+├── robots.txt
+└── 404.html
+
+Highlights
+
+Real Client Project
+
+This website was built and deployed for a real immigration consulting business operating in Canada.
+
+SEO-Focused Development
+
+The project includes:
+
+* Search engine optimized page titles
+* Meta descriptions
+* Canonical URLs
+* Open Graph tags
+* Twitter cards
+* Structured data schemas
+* XML sitemap
+* Robots.txt configuration
+
+Lead Generation
+
+The website was designed to convert visitors into consultation bookings through strategically placed calls-to-action and consultation forms.
+
+Screenshots
+
+Homepage
+
+Professional immigration services landing page.
+
+Consultation Booking
+
+Multi-step consultation intake process.
+
+Service Pages
+
+Dedicated pages for immigration pathways and legal services.
+
+Mobile Experience
+
+Responsive design optimized for mobile devices.
+
+Future Improvements
+
+* Full English version
+* Blog content expansion
+* Appointment scheduling integration
+* CRM integration
+* Multilingual support
+* Analytics dashboard
+
+Author
+
+Mahdiar Mazinani
+
+Computer Studies Student
+Langara College
+Vancouver, BC
+
+GitHub:
+https://github.com/MahdiarMzi
